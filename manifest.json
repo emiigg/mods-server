@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "novedades": "Menú nuevo, pueblo con puerto, combate, Navidad y más.",
+  "version": "2.0.1",
+  "novedades": "Menú animado, pueblo con puerto, combate, Navidad y más.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": [
@@ -495,13 +495,6 @@
       "sha1": "088769a8e05160a2bc0546267fc2e1c22542feb3"
     },
     {
-      "id": "Wq5SjeWM",
-      "nombre": "fancymenu_neoforge_3.11.2_MC_1.21.1",
-      "archivo": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
-      "sha1": "9433f75ff1e4f78d92167c449e814a3435aa11eb"
-    },
-    {
       "id": "uXXizFIs",
       "nombre": "ferritecore-7.0.3-neoforge",
       "archivo": "ferritecore-7.0.3-neoforge.jar",
@@ -568,7 +561,7 @@
       "id": "guerra",
       "nombre": "guerra-1.0.0",
       "archivo": "guerra-1.0.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/guerra-1.0.0.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.1/guerra-1.0.0.jar",
       "sha1": "268ae39de2ea275240f9fd83b04f4784ed28e889"
     },
     {
@@ -614,13 +607,6 @@
       "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de"
     },
     {
-      "id": "J81TRJWm",
-      "nombre": "konkrete_neoforge_1.9.9_MC_1.21",
-      "archivo": "konkrete_neoforge_1.9.9_MC_1.21.jar",
-      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar",
-      "sha1": "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa"
-    },
-    {
       "id": "ordsPcFz",
       "nombre": "kotlinforforge-5.13.0-all",
       "archivo": "kotlinforforge-5.13.0-all.jar",
@@ -631,7 +617,7 @@
       "id": "kubejs-neoforge",
       "nombre": "kubejs-neoforge-2101.7.2-build.381",
       "archivo": "kubejs-neoforge-2101.7.2-build.381.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/kubejs-neoforge-2101.7.2-build.381.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.1/kubejs-neoforge-2101.7.2-build.381.jar",
       "sha1": "c795402c73988ed0c03ce61767f9606aa1d606d8"
     },
     {
@@ -740,13 +726,6 @@
       "sha1": "05806ff152fab56f7c1b4b215d772ea73611283d"
     },
     {
-      "id": "CVT4pFB2",
-      "nombre": "melody_neoforge_1.0.10_MC_1.21",
-      "archivo": "melody_neoforge_1.0.10_MC_1.21.jar",
-      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar",
-      "sha1": "e83052a92c4ca0016bcfe7f0207273983dc84698"
-    },
-    {
       "id": "7tEfOcA7",
       "nombre": "mezz_config-1.21.1-neoforge-0.7.6-standalone",
       "archivo": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
@@ -757,7 +736,7 @@
       "id": "mobamputationneoforge",
       "nombre": "mobamputationneoforge-1.21.1-1.1.0",
       "archivo": "mobamputationneoforge-1.21.1-1.1.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/mobamputationneoforge-1.21.1-1.1.0.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.1/mobamputationneoforge-1.21.1-1.1.0.jar",
       "sha1": "0983515a53562f2b8c91e88b7c0470cf0b3acd4a"
     },
     {
@@ -785,8 +764,8 @@
       "id": "multiverso",
       "nombre": "multiverso-1.0.0",
       "archivo": "multiverso-1.0.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/multiverso-1.0.0.jar",
-      "sha1": "3754763d5bf9b9b29708bd6c87ebae0593fde100"
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.1/multiverso-1.0.0.jar",
+      "sha1": "81c346dd30b5a95e52213ba134a10533da1913c7"
     },
     {
       "id": "ERH7cFoy",
@@ -869,7 +848,7 @@
       "id": "rhino",
       "nombre": "rhino-2101.2.7-build.85",
       "archivo": "rhino-2101.2.7-build.85.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/rhino-2101.2.7-build.85.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.1/rhino-2101.2.7-build.85.jar",
       "sha1": "370598a1d2321c8a705ce539eb970375f20150c3"
     },
     {
@@ -1008,48 +987,8 @@
   ],
   "archivos": [
     {
-      "ruta": "config/fancymenu/assets/boton-encima.png",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__assets__boton-encima.png",
-      "sha1": "a0f39c93c6d6a84dd1695c561f9f860dfe612265"
-    },
-    {
-      "ruta": "config/fancymenu/assets/boton.png",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__assets__boton.png",
-      "sha1": "fc8a8ce22806c33475c156241a352d382d0f2b6c"
-    },
-    {
-      "ruta": "config/fancymenu/assets/fondo.png",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__assets__fondo.png",
-      "sha1": "75f9533064f2d1ef436cfaa329c1c51a0b2fc725"
-    },
-    {
-      "ruta": "config/fancymenu/assets/salir-encima.png",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__assets__salir-encima.png",
-      "sha1": "33038d2d397811306982f785b665369421a850bf"
-    },
-    {
-      "ruta": "config/fancymenu/assets/salir.png",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__assets__salir.png",
-      "sha1": "848a44d53b66d7c7ccbcf35f12af9df99b367b33"
-    },
-    {
-      "ruta": "config/fancymenu/customizablemenus.txt",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__customizablemenus.txt",
-      "sha1": "e3167a06439dcccb376f00ead943cd01c90bd576"
-    },
-    {
-      "ruta": "config/fancymenu/customization/multiverso.txt",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__customization__multiverso.txt",
-      "sha1": "6f41e4643b8e3e75ef3e85f442c7aea0255db9d5"
-    },
-    {
-      "ruta": "config/fancymenu/options.txt",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/config__fancymenu__options.txt",
-      "sha1": "931a47b436337ee99a57b942623f925ca6e21cb4"
-    },
-    {
       "ruta": "options.txt",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.0/options.txt",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.0.1/options.txt",
       "sha1": "37b18245a997976444f393f466dd22ffb25ccffa",
       "soloSiFalta": true
     },
