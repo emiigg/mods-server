@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "novedades": "Menú animado, pueblo con puerto, combate, Navidad y más.",
+  "version": "2.1.0",
+  "novedades": "Shaders: Complementary, BSL y MakeUp. Se activan en Configuración > Gráficos > Shader Packs.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": [
@@ -586,6 +586,13 @@
       "sha1": "590dbb164c8a1a54fad3055dd220f9fbfa8ff13d"
     },
     {
+      "id": "YL57xq9U",
+      "nombre": "iris-neoforge-1.8.14-beta.1+mc1.21.1",
+      "archivo": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885"
+    },
+    {
       "id": "9nfaJPtX",
       "nombre": "irons_lib-1.21.1-2.5.0",
       "archivo": "irons_lib-1.21.1-2.5.0.jar",
@@ -996,6 +1003,21 @@
       "ruta": "resourcepacks/FreshAnimations_v1.11.3.zip",
       "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/Mhvuk1Hn/FreshAnimations_v1.11.3_1.20%2B.zip",
       "sha1": "93b351858ff374e187f9e87dce88fbd2ea69e865"
+    },
+    {
+      "ruta": "shaderpacks/BSL_v10.1.10.zip",
+      "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+      "sha1": "c9e4e5a1b3be923201347335a8e3fbd152b4147e"
+    },
+    {
+      "ruta": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"
+    },
+    {
+      "ruta": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+      "sha1": "a9c8a6e6282baa102002a59a848430346ea81996"
     }
   ]
 }
