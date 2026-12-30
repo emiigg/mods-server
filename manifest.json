@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
-  "novedades": "Yunque y mesa de encantamientos con animaciones: trabajas con tus manos sobre el bloque. La mesa de encantamientos solo ofrece lo que ya aprendiste con la Anciana. Pegar fuera del modo combate casi no hace daño: entra con la J. Lo que buscas en los encargos solo lo ves tú y se recoge con clic derecho. Guía de misiones: el mapa marca a dónde ir (tecla I para ocultarla, coma para cambiar de misión, ñ para ver flechas en el suelo). Cosecha con clic derecho sin romper el cultivo y tala árboles enteros con hacha: entre más grande, más tarda. Una extraña energía protege ahora a los animales del pueblo y la casa de la Anciana. Gregorio, Tana, Duarte y la Anciana ahora te piden y reciben las cosas hablando con ellos, y a la derecha ves cuánto te falta. El equipo de diamante pide antes todas las misiones de hierro y oro, y nada encantado se puede usar sin la Anciana. Emotes: abre la rueda con F6 y agrega los tuyos. Pantalla completa sin bordes con F11: cambia de ventana sin que se minimice el juego. Bote de basura en el inventario: suelta ahí lo que no quieras y, si te equivocas, saca lo último que tiraste. Arreglos en las tiendas, en las misiones de la Anciana, en las puertas norte y este y en el libro de los familiares.",
+  "version": "2.3.0",
+  "novedades": "Bebidas en la taberna de Rosa, con sus botellas y su borrachera si te pasas. Ulises Montero, un cazador herido, acampa fuera de la muralla: nueva historia y su capítulo en el libro. El pueblo tiene más vida: más gente, niños, casas donde dormir y guardias que pelean. Los animales ya no se salen de sus corrales. Recuadro de misiones más claro: solo se despliega la que sigues. Dos puertas juntas se abren con un clic. Ahora se ve mucho más lejos (Distant Horizons). Y ojo con la feria de noche...",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": [
@@ -33,6 +33,13 @@
       "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9"
     },
     {
+      "id": "cinematic interaction-neoforge",
+      "nombre": "Cinematic Interaction-NeoForge-1.21.1-0.18.30",
+      "archivo": "Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar",
+      "url": "https://edge.forgecdn.net/files/9345/403/Cinematic%20Interaction-NeoForge-1.21.1-0.18.30.jar",
+      "sha1": "6ce24a0d4ebd7bd34e2c41ed5e3bea6d34fe58b6"
+    },
+    {
       "id": "Wnxd13zP",
       "nombre": "Clumps-neoforge-1.21.1-19.0.0.1",
       "archivo": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
@@ -45,6 +52,13 @@
       "archivo": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
       "sha1": "55c1844b44b0e9aebffddee811429d1d06db2778"
+    },
+    {
+      "id": "uCdwusMi",
+      "nombre": "DistantHorizons-3.5.0-1.21.1-fabric-neoforge",
+      "archivo": "DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "sha1": "796018fcae060183766e11ae803f8064c722b9e3"
     },
     {
       "id": "8DfbfASn",
@@ -349,10 +363,10 @@
     },
     {
       "id": "e0M1UDsY",
-      "nombre": "collective-1.21.1-9.8",
-      "archivo": "collective-1.21.1-9.8.jar",
-      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/KbNtpjar/collective-1.21.1-9.8.jar",
-      "sha1": "0ed375bfb67957a7b1f0717fe4243100b7ec9242"
+      "nombre": "collective-1.21.1-9.13",
+      "archivo": "collective-1.21.1-9.13.jar",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJCXJcx2/collective-1.21.1-9.13.jar",
+      "sha1": "c78679b3082ab33efa690f452e2a4c67e22e0752"
     },
     {
       "id": "wGKYL7st",
@@ -395,6 +409,13 @@
       "archivo": "curios-neoforge-9.6.1+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
       "sha1": "0655348ff267e114dff016332ea7ed4527b43284"
+    },
+    {
+      "id": "ETlrkaYF",
+      "nombre": "cwb-5.0.1+1.21.0.neoforge",
+      "archivo": "cwb-5.0.1+1.21.0.neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/CiVVVQZd/cwb-5.0.1%2B1.21.0.neoforge.jar",
+      "sha1": "552d7bb46a8d1513af0c8d8df0b44ce176176f64"
     },
     {
       "id": "fnAffV0n",
@@ -568,7 +589,7 @@
       "id": "guerra",
       "nombre": "guerra-1.0.0",
       "archivo": "guerra-1.0.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.2.0/guerra-1.0.0.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/guerra-1.0.0.jar",
       "sha1": "268ae39de2ea275240f9fd83b04f4784ed28e889"
     },
     {
@@ -591,13 +612,6 @@
       "archivo": "immersive_armors-1.7.7+1.21.1-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/eE2Db4YU/versions/LSCebAiM/immersive_armors-1.7.7%2B1.21.1-neoforge.jar",
       "sha1": "590dbb164c8a1a54fad3055dd220f9fbfa8ff13d"
-    },
-    {
-      "id": "cinematic-interactions",
-      "nombre": "Cinematic Interaction-NeoForge-1.21.1-0.18.30",
-      "archivo": "Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar",
-      "url": "https://edge.forgecdn.net/files/9345/403/Cinematic%20Interaction-NeoForge-1.21.1-0.18.30.jar",
-      "sha1": "6ce24a0d4ebd7bd34e2c41ed5e3bea6d34fe58b6"
     },
     {
       "id": "YL57xq9U",
@@ -638,7 +652,7 @@
       "id": "kubejs-neoforge",
       "nombre": "kubejs-neoforge-2101.7.2-build.381",
       "archivo": "kubejs-neoforge-2101.7.2-build.381.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.2.0/kubejs-neoforge-2101.7.2-build.381.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/kubejs-neoforge-2101.7.2-build.381.jar",
       "sha1": "c795402c73988ed0c03ce61767f9606aa1d606d8"
     },
     {
@@ -757,7 +771,7 @@
       "id": "mobamputationneoforge",
       "nombre": "mobamputationneoforge-1.21.1-1.1.0",
       "archivo": "mobamputationneoforge-1.21.1-1.1.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.2.0/mobamputationneoforge-1.21.1-1.1.0.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/mobamputationneoforge-1.21.1-1.1.0.jar",
       "sha1": "0983515a53562f2b8c91e88b7c0470cf0b3acd4a"
     },
     {
@@ -785,8 +799,8 @@
       "id": "multiverso",
       "nombre": "multiverso-1.0.0",
       "archivo": "multiverso-1.0.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.2.0/multiverso-1.0.0.jar",
-      "sha1": "3ee3576c6e8ee74cee300c636bc46e8b589fed6a"
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/multiverso-1.0.0.jar",
+      "sha1": "51ebfedc9f0dfcca2bbbfc1d34fe6d92e623c1cb"
     },
     {
       "id": "ERH7cFoy",
@@ -869,7 +883,7 @@
       "id": "rhino",
       "nombre": "rhino-2101.2.7-build.85",
       "archivo": "rhino-2101.2.7-build.85.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.2.0/rhino-2101.2.7-build.85.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/rhino-2101.2.7-build.85.jar",
       "sha1": "370598a1d2321c8a705ce539eb970375f20150c3"
     },
     {
@@ -964,6 +978,13 @@
       "sha1": "db15156eec4320c2997c4dd4948119472de01224"
     },
     {
+      "id": "vRYk0bv7",
+      "nombre": "trashslot-neoforge-1.21.1-21.1.11",
+      "archivo": "trashslot-neoforge-1.21.1-21.1.11.jar",
+      "url": "https://cdn.modrinth.com/data/vRYk0bv7/versions/HY8Ybozd/trashslot-neoforge-1.21.1-21.1.11.jar",
+      "sha1": "ce09d0128e6a7d225e731e1307f9c1deddac209a"
+    },
+    {
       "id": "abooMhox",
       "nombre": "treeharvester-1.21.1-11.2",
       "archivo": "treeharvester-1.21.1-11.2.jar",
@@ -1011,26 +1032,12 @@
       "archivo": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f"
-    },
-    {
-      "id": "ETlrkaYF",
-      "nombre": "cwb-5.0.1+1.21.0.neoforge",
-      "archivo": "cwb-5.0.1+1.21.0.neoforge.jar",
-      "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/CiVVVQZd/cwb-5.0.1%2B1.21.0.neoforge.jar",
-      "sha1": "552d7bb46a8d1513af0c8d8df0b44ce176176f64"
-    },
-    {
-      "id": "vRYk0bv7",
-      "nombre": "trashslot-neoforge-1.21.1-21.1.11",
-      "archivo": "trashslot-neoforge-1.21.1-21.1.11.jar",
-      "url": "https://cdn.modrinth.com/data/vRYk0bv7/versions/HY8Ybozd/trashslot-neoforge-1.21.1-21.1.11.jar",
-      "sha1": "ce09d0128e6a7d225e731e1307f9c1deddac209a"
     }
   ],
   "archivos": [
     {
       "ruta": "options.txt",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.2.0/options.txt",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/options.txt",
       "sha1": "37b18245a997976444f393f466dd22ffb25ccffa",
       "soloSiFalta": true
     },
