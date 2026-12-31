@@ -1,6 +1,6 @@
 {
-  "version": "2.3.0",
-  "novedades": "Bebidas en la taberna de Rosa, con sus botellas y su borrachera si te pasas. Ulises Montero, un cazador herido, acampa fuera de la muralla: nueva historia y su capítulo en el libro. El pueblo tiene más vida: más gente, niños, casas donde dormir y guardias que pelean. Los animales ya no se salen de sus corrales. Recuadro de misiones más claro: solo se despliega la que sigues. Dos puertas juntas se abren con un clic. Ahora se ve mucho más lejos (Distant Horizons). Y ojo con la feria de noche...",
+  "version": "2.4.0",
+  "novedades": "El Nether se abre: termina la cacería de Ulises y el paso es tuyo. Biomas, plantas, criaturas y equipo nuevos con BetterNether. Las fortalezas, los bastiones y los jefes se abren por fases con el capítulo del Nether. La historia sigue: conoce a Abril, la botánica, y lo que Ulises no había contado.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": [
@@ -17,6 +17,13 @@
       "archivo": "BOMD-NeoForge-1.21-1.3.3.jar",
       "url": "https://cdn.modrinth.com/data/hFUzfDsn/versions/snhDYBxP/BOMD-NeoForge-1.21-1.3.3.jar",
       "sha1": "446ff63afb858ad49149d24b72541739de83d38d"
+    },
+    {
+      "id": "fxX3RlL5",
+      "nombre": "BetterNether-21.0.36",
+      "archivo": "BetterNether-21.0.36.jar",
+      "url": "https://cdn.modrinth.com/data/fxX3RlL5/versions/md82DfXx/BetterNether-21.0.36.jar",
+      "sha1": "0911733f87642ab75402a0ac17d50a1d6a5bbbd9"
     },
     {
       "id": "GkIc6rRo",
@@ -313,6 +320,13 @@
       "sha1": "be8a1146d9d551edb115096c3045711360775fb0"
     },
     {
+      "id": "7bdKEtKC",
+      "nombre": "bclib-21.0.37",
+      "archivo": "bclib-21.0.37.jar",
+      "url": "https://cdn.modrinth.com/data/7bdKEtKC/versions/6oEVJq7u/bclib-21.0.37.jar",
+      "sha1": "33f60eeeed40fdca480a0593d846461363530bc5"
+    },
+    {
       "id": "iHLDc0eo",
       "nombre": "better-advanced-tooltips-2101.1.0-build.5",
       "archivo": "better-advanced-tooltips-2101.1.0-build.5.jar",
@@ -589,7 +603,7 @@
       "id": "guerra",
       "nombre": "guerra-1.0.0",
       "archivo": "guerra-1.0.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/guerra-1.0.0.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.4.0/guerra-1.0.0.jar",
       "sha1": "268ae39de2ea275240f9fd83b04f4784ed28e889"
     },
     {
@@ -652,7 +666,7 @@
       "id": "kubejs-neoforge",
       "nombre": "kubejs-neoforge-2101.7.2-build.381",
       "archivo": "kubejs-neoforge-2101.7.2-build.381.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/kubejs-neoforge-2101.7.2-build.381.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.4.0/kubejs-neoforge-2101.7.2-build.381.jar",
       "sha1": "c795402c73988ed0c03ce61767f9606aa1d606d8"
     },
     {
@@ -771,7 +785,7 @@
       "id": "mobamputationneoforge",
       "nombre": "mobamputationneoforge-1.21.1-1.1.0",
       "archivo": "mobamputationneoforge-1.21.1-1.1.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/mobamputationneoforge-1.21.1-1.1.0.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.4.0/mobamputationneoforge-1.21.1-1.1.0.jar",
       "sha1": "0983515a53562f2b8c91e88b7c0470cf0b3acd4a"
     },
     {
@@ -799,8 +813,8 @@
       "id": "multiverso",
       "nombre": "multiverso-1.0.0",
       "archivo": "multiverso-1.0.0.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/multiverso-1.0.0.jar",
-      "sha1": "51ebfedc9f0dfcca2bbbfc1d34fe6d92e623c1cb"
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.4.0/multiverso-1.0.0.jar",
+      "sha1": "b2481b61de41a54fdf6e5de6c692032501246519"
     },
     {
       "id": "ERH7cFoy",
@@ -883,7 +897,7 @@
       "id": "rhino",
       "nombre": "rhino-2101.2.7-build.85",
       "archivo": "rhino-2101.2.7-build.85.jar",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/rhino-2101.2.7-build.85.jar",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.4.0/rhino-2101.2.7-build.85.jar",
       "sha1": "370598a1d2321c8a705ce539eb970375f20150c3"
     },
     {
@@ -1020,6 +1034,20 @@
       "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919"
     },
     {
+      "id": "R8uGDQpB",
+      "nombre": "worldweaver-21.0.38",
+      "archivo": "worldweaver-21.0.38.jar",
+      "url": "https://cdn.modrinth.com/data/R8uGDQpB/versions/xCOQBHO7/worldweaver-21.0.38.jar",
+      "sha1": "f696e4d2f168c5e5fe6f597e28cd2e1482404326"
+    },
+    {
+      "id": "HZmhgdJk",
+      "nombre": "wunderlib-21.0.12",
+      "archivo": "wunderlib-21.0.12.jar",
+      "url": "https://cdn.modrinth.com/data/HZmhgdJk/versions/irPnAejT/wunderlib-21.0.12.jar",
+      "sha1": "ad7ce5c8c3c413617376cdbaad3e1dbbb6024fad"
+    },
+    {
       "id": "1bokaNcj",
       "nombre": "xaerominimap-neoforge-1.21.1-26.6.0",
       "archivo": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -1037,7 +1065,7 @@
   "archivos": [
     {
       "ruta": "options.txt",
-      "url": "https://github.com/emiigg/mods-server/releases/download/v2.3.0/options.txt",
+      "url": "https://github.com/emiigg/mods-server/releases/download/v2.4.0/options.txt",
       "sha1": "37b18245a997976444f393f466dd22ffb25ccffa",
       "soloSiFalta": true
     },
